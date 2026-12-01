@@ -140,6 +140,39 @@ Payment systems in Manhattan should offer fast and secure electronic options whi
 
 A competitive market for merchant equipment could encourage better payment terminals, cash-management devices, and accounting tools. The city can help by publishing neutral procurement guidance and supporting small businesses as they adopt secure systems, without favoring a particular vendor or excluding customers who rely on cash.
 
+### Personal-care facilities and technology
+
+Public restrooms can do more than provide basic access. Thoughtfully designed facilities can support hygiene, comfort, and dignity—everyday needs that connect people across backgrounds and generations. Compared with earlier eras, modern water systems, accessible design, and reliable maintenance give cities a chance to make public hospitality more inclusive and dependable.
+
+Restrooms could offer optional warm-water bidet-style washing, with separate, carefully directed controls for front and rear cleaning. The water supply must be potable, the spray nozzles self-rinsing or automatically sanitized, and the controls easy to understand and reach. Soap and handwashing facilities should be available at the sink; soap should not be applied to sensitive areas.
+
+If a facility offers foot-washing, it should be a separate, accessible station designed to prevent slipping, splashing, and cross-contamination. It should not require bare feet: users should be able to wash their feet while seated, and staff should be able to clean the basin thoroughly between uses.
+
+Optional paid upgrades could help support maintenance, but essential sanitation, handwashing, and accessible facilities should not depend on payment. If payment is used for a shower or premium service, it should be transparent, affordable, and offer accessible ways to pay.
+
+Secure, single-occupant showers could provide privacy for people who need them, including unhoused residents, workers, travelers, and people without reliable access to bathing. Facilities should include changing space, hooks, seating, good ventilation, emergency call options, and clear time limits that preserve access for others without compromising safety.
+
+A shower booth could offer a scheduled, heated session—perhaps around twenty minutes—with reliable temperature controls and automatic cleaning between users. Laundry or shoe-cleaning services might be offered nearby or through a separate compartment, so clean clothes and footwear are handled hygienically and never exposed to shower water or cleaning chemicals.
+
+Personal-care booths could also offer services such as secure lockers, laundry pickup, shoe repair, and basic grooming. Any automated equipment should be optional, easy to stop, and designed with a human attendant available when needed. No robot should touch a user’s body or collect sensitive personal information without clear consent.
+
+These services could support a more welcoming city, but they need thoughtful operating plans: trained staff, routine inspections, clear cleaning logs, accessible design, dependable supplies, and a straightforward way to report problems. Good maintenance is as important as an impressive design.
+
+### Computing and AI manufacturing
+
+The city and its partners could also support American development of more efficient computing systems for AI, robotics, and public infrastructure. That effort should bring together universities, manufacturers, startups, workers, and responsible investors, with a focus on practical performance, energy use, reliability, and cost.
+
+Advanced chip packaging can bring processors and high-bandwidth memory closer together, helping meet the demands of AI and high-performance computing. That does not automatically mean every function belongs on one laptop-style motherboard. Design choices must account for cooling, power, repairability, manufacturing yield, and the needs of the device.
+
+A modular computer architecture could make parts easier to replace and upgrade. Antennas, audio, memory, storage, and external connections should be arranged to meet established electrical and safety standards, with careful attention to heat, electromagnetic interference, and repair access.
+
+Local or onboard memory can help a system respond quickly, but it does not eliminate the need for sound memory management or secure storage. Designers should make clear which information stays on a device, which can be transmitted, and how it is protected.
+
+New processor designs and machine-code techniques may improve particular tasks, but they must be tested against existing systems using transparent benchmarks. Claims about speed, efficiency, or capability should be supported by reproducible results rather than speculative architecture diagrams.
+
+Graphene optical interconnects are still a research-stage idea, while silicon photonics and co-packaged optics are more established directions for moving large amounts of data between computing components. TSMC’s CoWoS advanced packaging is in production for AI and high-performance computing, and HBM integration is an important part of current high-end systems. These technologies offer opportunities, but their cost, supply, energy needs, and manufacturability still matter. Sources: [Nature Reviews Electrical Engineering](https://www.nature.com/articles/s44287-025-00223-0), [TSMC CoWoS](https://3dfabric.tsmc.com/english/dedicatedFoundry/technology/cowos.htm), [TSMC HPC Platform](https://www.tsmc.com/english/dedicatedFoundry/technology/platform_HPC_tech_WLSI).
+
+New York could help build the talent and business ecosystem for advanced computing without promising that a single new chip design will solve every problem. Investment should support research, technical education, prototyping, and manufacturing partnerships, with independent evaluation of safety, privacy, energy use, and public benefit. The aim should be technology that works well—and serves people well.
 A thriving city needs both ambition and restraint. It should welcome useful technology, but not confuse surveillance with intelligence or automation with progress. It should encourage business while protecting workers and residents. Education, housing, and opportunity should be foundations of prosperity—not rewards reserved for people who have already succeeded.
 
 My final joke is this: if you manage to open every empty storefront, New Yorkers will still ask why the one on their block is a bank, a pharmacy, or a place selling $19 coffee. But at least they’ll be asking while walking past a lively neighborhood—and that would be progress.

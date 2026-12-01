@@ -98,6 +98,48 @@ Programs should be measured by results that matter: stable housing, increased ea
 
 The people most affected by a policy should help shape it from the beginning. Residents experiencing poverty, workers, small-business owners, students, and neighborhood organizations should have a meaningful role in designing the programs intended to serve them.
 
+New York City could create a network of durable, attractive public restrooms designed specifically for outdoor use. The facilities should connect safely to the city’s electrical and water systems and be placed where demand is greatest, including busy commercial districts, parks, transit areas, and neighborhoods with few existing options.
+
+The design should be modular, making units easier to manufacture, install, repair, and relocate. Standardized components can reduce costs and simplify maintenance while allowing the city to expand the network over time.
+
+Materials should be sturdy, weather-resistant, easy to clean, and chosen for long service life. Designs should balance durability, accessibility, comfort, and cost rather than relying on expensive finishes that are difficult to maintain.
+
+Color-coded modules could help distinguish different features or service levels, while carefully planned advertising panels could contribute revenue. Advertising should be tasteful and never interfere with privacy, accessibility, wayfinding, or the dignity of restroom users.
+
+Privacy must be built into the structure. Stalls and doors should provide reliable visual screening, strong locks, and appropriate ventilation. Clear sightlines around entrances can support safety without exposing people using the facilities.
+
+Every location should provide clean running water, soap, hand-drying options, waste bins, and consistently replenished toilet paper. Sensors may help staff spot low supplies or maintenance needs, but they should not collect identifying information about visitors.
+
+Restrooms should be accessible to people with disabilities and usable by people of different ages and needs. Where practical, family and all-gender facilities can make the network more convenient and welcoming.
+
+A dedicated sanitation business unit could coordinate design, construction, upkeep, and performance monitoring. Its funding could combine city investment with carefully regulated advertising revenue, grants, and partnerships, while ensuring that basic public access remains affordable or free.
+
+The city should publish clear service standards, such as cleaning frequency, repair response times, supply availability, and accessibility requirements. Residents should have a simple way to report problems and see whether they have been resolved.
+
+Robotics could support restroom cleaning and other sanitation work, but machines should assist trained workers rather than replace essential human judgment. Equipment needs to be safe around people, easy to service, and capable of handling everyday messes reliably.
+
+The city could also test robotic equipment for removing debris from sidewalks, cleaning building exteriors where appropriate, and maintaining alleys. Any chemical or disinfectant use should follow health and environmental rules, with particular care near people, plants, waterways, and food businesses.
+
+Robotics and sensors should be introduced through small, independently evaluated pilots. The city should compare costs, effectiveness, worker safety, accessibility, and environmental effects before deciding whether to expand a program.
+
+Sanitation workers should help choose and test the equipment they will use. Training, protective equipment, fair wages, and clear responsibility for repairs are essential parts of a successful technology program.
+
+The city could work with food-service businesses to improve sanitation through practical guidance, training, and inspections focused on prevention and problem-solving. Data analysis and AI summaries may help identify recurring issues across inspections, provided the systems are accurate, transparent, and reviewed by qualified staff.
+
+Food-safety technology should support—not replace—professional judgment. Any analysis should clearly distinguish measured facts from estimates, protect business and personal information, and give restaurants a fair opportunity to correct problems.
+
+Restaurants serving hot food could adopt consistent packaging practices that help preserve temperature and reduce contamination. Heat-resistant, tamper-evident packaging should be selected with food safety, accessibility, cost, and environmental impact in mind.
+
+For pizza shops, especially those selling individual slices to go, the city and industry could develop practical guidance on packaging, holding temperatures, handwashing, and clean work surfaces. The goal should be to protect food quality while keeping New York’s familiar slice convenient and affordable.
+
+Gloves are not a substitute for handwashing. Food workers should follow applicable food-safety rules, change gloves when required, and wash their hands after handling waste, cleaning, touching their face, or performing other tasks that could contaminate food. Businesses should provide supplies and training that make safe practices routine.
+
+Pizza-making machines could be tested for tasks where consistent timing or temperature control would help. Any new standard should be developed with pizza makers and customers, and should measure quality, service time, food safety, reliability, and the effect on workers—not speed alone.
+
+Payment systems in Manhattan should offer fast and secure electronic options while preserving meaningful alternatives for people who cannot or prefer not to use them. Merchants should be able to choose approved technology that fits their business, with clear information about fees, security, accessibility, and customer privacy.
+
+A competitive market for merchant equipment could encourage better payment terminals, cash-management devices, and accounting tools. The city can help by publishing neutral procurement guidance and supporting small businesses as they adopt secure systems, without favoring a particular vendor or excluding customers who rely on cash.
+
 A thriving city needs both ambition and restraint. It should welcome useful technology, but not confuse surveillance with intelligence or automation with progress. It should encourage business while protecting workers and residents. Education, housing, and opportunity should be foundations of prosperity—not rewards reserved for people who have already succeeded.
 
 My final joke is this: if you manage to open every empty storefront, New Yorkers will still ask why the one on their block is a bank, a pharmacy, or a place selling $19 coffee. But at least they’ll be asking while walking past a lively neighborhood—and that would be progress.

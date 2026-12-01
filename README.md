@@ -1,9 +1,8 @@
-
 **Dear Mayor of New York City, Zohran Kwame Mamdani**
 
 *Written in the spirit of a letter to the mayor elected in 2025*
 
-One of the most misleading things about the mayor’s job may be the idea that you can simply get started on everything you hope to accomplish. The reality is probably a long queue of urgent needs, competing priorities, and meetings that breed more meetings. As an academic, you may bring a particular kind of patience to the office—but governing a city will require new nerves, too. The joke is that New York has so many problems, even the problems need an appointment.
+One of the most misleading things about the mayor’s job may be the idea that you can simply get started on everything you hope to accomplish. The reality is likely a long queue of urgent needs, competing priorities, and meetings that breed more meetings. As an academic, you may bring a particular kind of patience to the office—but governing a city will require new nerves, too. The joke is that New York has so many problems, even the problems need an appointment.
 
 I’ve been thinking about the privilege—and responsibility—of imagining how AI and new technology might help manage a city. New York includes every sort of publication and person: the world-renowned and the unsparing, the beloved and the overlooked, the lifelong reader and the person who has never been given a fair chance to learn. A city this diverse cannot be governed by one measure of success.
 
@@ -13,112 +12,95 @@ Manhattan has a mind of its own: restless, inventive, and sometimes unbalanced. 
 
 I believe that a city’s future should recognize the dignity and potential of every person. What people imagine, learn, and build can become part of a shared civic life. I am here; we are here—and city policy should begin with that recognition.
 
-Here are **fifty proposals** for how New York and America can grow revenue, create jobs, and raise living standards for people experiencing poverty:
+New York and America can grow revenue, create jobs, and raise living standards for people experiencing poverty by investing in practical opportunity. A dignified single-room housing option could give people a stable, affordable place to live, with reliable water and electricity, safe sanitation, secure storage, and access to shared kitchens and community spaces.
 
-1. **Create a dignified single-room housing option** for people who need a stable, affordable place to live. Each unit should have reliable water and electricity, safe sanitation, secure storage, and access to shared kitchens and community spaces.
+Learning should be built into housing. Residents should have access to quiet study areas, Wi-Fi, computers, libraries, adult education, and job-training programs. Housing programs should also offer voluntary help with benefits, health care, education, employment, and pathways to permanent housing.
 
-2. **Build learning into housing.** Provide quiet study areas, Wi-Fi, computers, and connections to libraries, adult education, and job-training programs.
+Paid entry-level jobs in parks, sanitation, libraries, food services, building maintenance, and community organizations could provide a first step into the workforce. These jobs should include clear opportunities to gain skills and advance.
 
-3. **Pair housing with voluntary support.** Residents should be able to get help with benefits, health care, education, employment, and permanent housing without being treated as a problem to manage.
+People should be able to learn while they work. Paid training time, flexible schedules, and access to literacy, English, digital-skills, and occupational programs can help workers make progress without giving up income.
 
-4. **Expand paid entry-level jobs** in parks, sanitation, libraries, food services, building maintenance, and community organizations, with clear paths to advancement.
+The city could work with employers, unions, colleges, and workers to create short, practical credentials that lead to real jobs. Training is most valuable when it connects directly to employment opportunities.
 
-5. **Offer training while people work.** Workers should be able to learn literacy, English, digital skills, and occupational skills on paid time, with flexible schedules.
+Apprenticeships in construction, transit, electrical work, health care, cooking, manufacturing, and clean energy can help residents develop marketable skills while earning a wage.
 
-6. **Create short, practical credentials** developed with employers, unions, colleges, and workers. Training should lead to real openings, not just another certificate on a shelf.
+Public contracts can be used to support quality jobs. Where legally possible, contractors receiving public funds should offer fair working conditions, training, and advancement opportunities.
 
-7. **Strengthen apprenticeships** in construction, transit, electrical work, health care, cooking, manufacturing, and clean energy.
+Public hiring could be easier to navigate. Simplified applications, recognition of equivalent experience, and understandable guidance would help qualified applicants who do not have college degrees.
 
-8. **Build career ladders into city contracts.** When public money supports a project, contractors should offer quality jobs, training, and advancement opportunities.
+Reliable child care helps parents keep jobs, attend training, and continue their education. Expanding affordable options would support families and the broader workforce.
 
-9. **Make public hiring easier to navigate.** Simplify applications, recognize equivalent experience, and provide clear guidance to applicants without college degrees.
+Residents should be able to reach health care and mental-health support through local clinics and trusted community organizations. Good health is essential to learning, working, and participating in community life.
 
-10. **Improve access to child care** for working families and students. Reliable care helps parents accept jobs, attend training, and complete education.
+Transportation costs can take a significant share of a low-income worker’s budget. Better access to affordable transit can help people reach jobs, schools, training, and essential services.
 
-11. **Connect residents to health care and mental-health support** through local clinics and trusted community organizations.
+Small businesses need practical support: help with bookkeeping, permits, legal guidance, insurance, technology, and finding suitable commercial space. Making these services easier to access can help neighborhood businesses survive and grow.
 
-12. **Reduce the burden of transportation costs** for low-income workers, students, and job seekers by improving access to affordable transit.
+Starting a business should not require navigating a maze of disconnected rules. The city could coordinate permits and inspections, publish requirements in plain language, and provide a clear point of contact for entrepreneurs.
 
-13. **Support small businesses with practical assistance:** bookkeeping, permits, legal guidance, insurance navigation, and help finding commercial space.
+City purchasing can help local businesses, where legally permissible, especially businesses that hire and train people from their neighborhoods. Keeping more public spending local can strengthen community economies.
 
-14. **Make it easier to start a business** by coordinating permits and inspections, publishing plain-language requirements, and offering a single point of contact.
+Small businesses may benefit from assistance adopting technology for scheduling, payments, inventory, online sales, and accessibility. Affordable financing, credit-building support, and technical advice can help them make these investments responsibly.
 
-15. **Use city purchasing to support local businesses** where legally permissible, especially firms that hire and train neighborhood residents.
+New York could bring engineers, restaurant workers, manufacturers, unions, and small businesses together to develop useful, safe, and affordable robots and automation systems. The goal should be American-made technology that solves practical problems and creates good jobs.
 
-16. **Help neighborhood businesses adopt technology** for scheduling, payments, inventory, online sales, and accessibility.
+Robotics development should focus on cost per unit, maintenance, reliability, ease of repair, and safety. Machines do not need to be futuristic or indestructible; they need to perform everyday tasks effectively and withstand ordinary wear.
 
-17. **Expand access to affordable financing** for small businesses through responsible loan programs, credit-building support, and technical assistance.
+Restaurant-grade robots could assist with repetitive or physically demanding work, such as carrying supplies, washing dishes, cleaning, or moving food. Hospitality, judgment, and human connection should remain central to the customer experience.
 
-18. **Develop a public-private robot and automation initiative** focused on useful, safe, and affordable machines designed and built in America.
+Businesses should be able to test new equipment in supervised pilots before investing. These pilots should measure safety, reliability, energy use, maintenance costs, effects on workers, and customer experience.
 
-19. **Bring engineers, restaurant workers, manufacturers, unions, and small businesses together** to identify tasks where automation can reduce injury and repetitive work.
+As automation expands, workers should have a voice in how it is introduced. Employers and public agencies should provide human oversight, retraining, and clear processes for addressing changes to jobs and working conditions.
 
-20. **Keep people central as automation spreads.** Require early worker input, human oversight, retraining, and clear processes for addressing job losses or changes.
+The city can use AI to improve public services, such as translating forms, helping residents find programs, and identifying delays in service. These tools should complement—not replace—accessible assistance from city employees.
 
-21. **Focus robotics development on practical costs per unit,** maintenance, reliability, ease of repair, and safe operation—not on futuristic features that businesses cannot afford.
+Any technology purchased by the city should have clear standards for accountability, privacy, cybersecurity, and human review. Residents should be able to understand how a system is being used and how to challenge consequential decisions.
 
-22. **Support restaurant-grade robots** for repetitive tasks such as dishwashing, carrying supplies, food preparation, and cleaning, while leaving judgment and hospitality to people.
+Technology can help city agencies understand broad conditions, such as traffic patterns, infrastructure needs, air quality, and emergency response times. That work should rely on data collected for a clear purpose, with appropriate safeguards and public reporting.
 
-23. **Help restaurants test equipment in supervised pilots** before investment, measuring safety, uptime, energy use, labor impacts, and customer experience.
+Drones may be useful for specific tasks such as inspecting bridges, assessing storm damage, locating fires, or supporting search-and-rescue operations. Their use should be limited to lawful, clearly defined purposes and carried out by trained operators.
 
-24. **Establish responsible AI procurement standards** for city agencies, including clear accountability, privacy safeguards, security reviews, and human decision-making for consequential services.
+The city should not use drones to conduct continuous surveillance of residents or to build broad records of people’s identities, addresses, behavior, or history. Public safety does not require treating everyone as a subject of investigation.
 
-25. **Use AI to improve city information services,** such as translating forms, helping residents find programs, and identifying delays—without replacing accessible human assistance.
+Drones should not be used to detain people. Any use of public-safety technology must respect civil rights, protect privacy, and preserve human accountability. Decisions affecting a person’s liberty should remain subject to law, due process, and review by responsible human officials.
 
-26. **Protect personal data.** The city should collect only information it has a clear legal and public purpose to use, limit who can access it, and set retention and deletion rules.
+The city could establish an independent technology oversight board including residents, civil-rights experts, workers, technologists, and public agencies. The board could review proposed uses of AI and drones, examine privacy and safety risks, and publish its findings.
 
-27. **Do not build a general-purpose system for tracking people’s identities, addresses, behavior, or history across the city.** Any public-safety technology must be narrowly justified, independently reviewed, and subject to enforceable safeguards.
+Vacant storefronts are an opportunity to revive neighborhood streets. A storefront revitalization fund could help with repairs, accessibility, lighting, energy upgrades, and code compliance.
 
-28. **Do not use drones to detain people.** Any drone use by public agencies should have a specific lawful purpose, trained operators, public reporting, and strong limits on surveillance and data retention.
+The city could map vacant commercial spaces and make reliable information available about rents, conditions, zoning, and available support. This information should help entrepreneurs find space while respecting the privacy of owners and tenants.
 
-29. **Use technology to improve emergency response and infrastructure inspections** where it can reduce risk, such as checking bridges, locating fires, or assessing storm damage—without turning routine city life into continuous monitoring.
+Empty storefronts could be matched with entrepreneurs, nonprofits, artists, and community services through transparent, time-limited programs. Temporary uses can help test ideas and bring activity back to a block.
 
-30. **Create a public technology oversight board** that includes residents, civil-rights experts, workers, technologists, and city agencies, and publish its findings.
+Landlords could be encouraged to lease suitable spaces through incentives tied to fair rents, good maintenance, and stable occupancy. The city should also help prospective tenants understand commercial leases before signing.
 
-31. **Establish a storefront revitalization fund** offering grants or low-cost loans for repairs, code compliance, accessibility, lighting, and energy upgrades.
+Blanket punishment for vacancy is unlikely to solve every problem. Empty spaces can have many causes, so the city should begin with fair notice, mediation, and targeted incentives, while preserving due process and exceptions for genuine hardship.
 
-32. **Map vacant commercial spaces** and publish reliable information about rents, conditions, zoning, and available support, while protecting owners’ and tenants’ privacy.
+Neighborhood business incubators could offer shared equipment, advice, and flexible starter leases in underused commercial spaces. These spaces could help new businesses test their ideas before taking on the cost of a permanent location.
 
-33. **Match empty storefronts with entrepreneurs, nonprofits, artists, and community services** through transparent, time-limited programs.
+Sidewalks should be welcoming and accessible, with room to walk, good lighting, seating, trees, and well-managed deliveries. Better curb management can help stores receive goods without blocking buses, sidewalks, bike lanes, or emergency access.
 
-34. **Encourage commercial landlords to lease suitable spaces** by offering incentives tied to responsible rents, maintenance, and long-term occupancy.
+New York could strengthen its morning food businesses by supporting bagel shops and coffee servers with training, equipment financing, and help maintaining quality. A machine can speed up a process, but it cannot replace the care and skill behind a truly good New York bagel.
 
-35. **Avoid blanket punishment for vacant storefronts.** Vacancy can have many causes; use fair notices, mediation, and targeted incentives before penalties, with due process and clear hardship exceptions.
+The city can celebrate its food traditions through culinary apprenticeships, small-business grants, neighborhood markets, and access to commercial kitchens. These programs can connect food, culture, and employment.
 
-36. **Create neighborhood business incubators** in underused commercial spaces, offering shared equipment, advice, and flexible starter leases.
+Restaurants interested in grilled foods should have access to training in food safety, ventilation, fire prevention, and energy-efficient equipment. Technology can assist with repetitive tasks, while skilled workers remain responsible for preparation and quality.
 
-37. **Make sidewalks inviting and accessible** with clear walking space, good lighting, seating, trees, and well-managed loading and deliveries.
+Connecting restaurants with regional farms, bakeries, and producers can strengthen local supply chains. Community markets and pop-up retail can also give entrepreneurs a lower-cost way to test products before leasing permanent space.
 
-38. **Improve loading and curb management** so shops can receive goods efficiently without blocking buses, sidewalks, bike lanes, or emergency access.
+Suitable empty lots and public spaces could host temporary markets, gardens, or cultural events through clear permitting and meaningful community input. Such uses can bring life to a neighborhood while longer-term plans are developed.
 
-39. **Build a more dependable morning bagel and coffee operation** by supporting independent shops with training, equipment financing, and quality standards—not by assuming a machine alone can make a great bagel.
+Affordable housing near jobs and transit can reduce the time and money workers spend commuting. City services should also be easier to access through multilingual help, in-person options, mobile services, and forms written in plain language.
 
-40. **Celebrate New York’s food traditions** through small-business grants, culinary apprenticeships, neighborhood food markets, and access to commercial kitchens.
+Digital access is increasingly necessary for education and work. Affordable broadband, public computers, and practical technology support in libraries and community centers can help residents participate fully.
 
-41. **Help restaurants offer excellent grilled foods safely** with training in food handling, ventilation, fire prevention, and energy-efficient equipment.
+Programs should be measured by results that matter: stable housing, increased earnings, job retention, educational progress, small-business survival, and improvements in quality of life. The city should publish results regularly so residents can see what is working and what needs to change.
 
-42. **Support local food suppliers** by connecting restaurants with regional farms, bakeries, and producers, improving supply resilience and keeping more spending in the area.
+The people most affected by a policy should help shape it from the beginning. Residents experiencing poverty, workers, small-business owners, students, and neighborhood organizations should have a meaningful role in designing the programs intended to serve them.
 
-43. **Expand community markets and pop-up retail** so new entrepreneurs can test products before taking on the cost of a permanent storefront.
-
-44. **Turn empty lots and suitable public spaces into temporary markets, gardens, or cultural events** through clear permits and meaningful community input.
-
-45. **Invest in affordable housing near jobs and transit** so workers do not have to spend excessive time and money getting to work.
-
-46. **Make city services easier to access** with multilingual help, in-person options, mobile services, and forms written in plain language.
-
-47. **Improve digital access** by expanding affordable broadband, public computer access, and practical technology support in libraries and community centers.
-
-48. **Measure what matters:** stable housing, earnings, job retention, educational progress, business survival, and improvements in residents’ quality of life.
-
-49. **Publish results regularly** so residents can see which programs are working, where money is going, and what needs to change.
-
-50. **Build policy with the people affected by it.** Residents experiencing poverty, workers, small-business owners, students, and neighborhood groups should help shape programs from the beginning—not merely be consulted after decisions are made.
-
-A thriving city needs both ambition and restraint. It should welcome useful technology, but not confuse surveillance with intelligence or automation with progress. It should encourage business, but also protect workers and residents. And it should treat education, housing, and opportunity as foundations of prosperity, not rewards reserved for people who have already succeeded.
+A thriving city needs both ambition and restraint. It should welcome useful technology, but not confuse surveillance with intelligence or automation with progress. It should encourage business while protecting workers and residents. Education, housing, and opportunity should be foundations of prosperity—not rewards reserved for people who have already succeeded.
 
 My final joke is this: if you manage to open every empty storefront, New Yorkers will still ask why the one on their block is a bank, a pharmacy, or a place selling $19 coffee. But at least they’ll be asking while walking past a lively neighborhood—and that would be progress.
 
 **Respectfully,**  
 *A New Yorker with ideas, questions, and hope*
-
